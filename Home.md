@@ -1,8 +1,7 @@
 Welcome to the ContextProject wiki!
 
 ## Team Members
-![](
-http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
+![](http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
 * Nick Cleintuar
   * _Lead Tester_
   * _Audio Engineer_
@@ -33,5 +32,7 @@ http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
   * _**Product Owner**_
   * _Animator_
   * _Product (Brand) Manager_
+
+
 Every member is also an artist, a programmer and a tester.
 The scrum roles have been bolded.
