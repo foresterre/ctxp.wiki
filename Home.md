@@ -1,23 +1,35 @@
 Welcome to the ContextProject wiki!
 
 ## Team Members
-![](https://duckduckgo.com/assets/badges/logo_square.64.png)
-* Nick Cleintuar [Insert Image]
+![](
+http://ilumeo.com/~AIMinions/github/wiki/img/5.jpg)
+* Nick Cleintuar
   * _Lead Tester_
   * _Audio Engineer_
+
+![](https://duckduckgo.com/assets/badges/logo_square.64.png)
 * Martijn Gribnau [Insert Image]
   * _Assistant Producer_
   * _Creative Director_
+
+![](
+http://ilumeo.com/~AIMinions/github/wiki/img/2.jpg)
 * Jean de Leeuw [Insert Image]
   * _**Scrum Master**_
   * _UI Editor_
   * _Lead Artist_
   * _Technical Artist_
+
+![](
+http://ilumeo.com/~AIMinions/github/wiki/img/1.jpg)
 * Benjamin Los [Insert Image]
   * _Game Designer_
   * _Lead Programmer_
   * _Project Manager/Producer_
-* Jurgen van Schagen [Insert Image]
+
+![](
+http://ilumeo.com/~AIMinions/github/wiki/img/Jurgen.jpg)
+* Jurgen van Schagen
   * _**Product Owner**_
   * _Animator_
   * _Product (Brand) Manager_
