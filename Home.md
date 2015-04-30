@@ -1,22 +1,22 @@
 Welcome to the ContextProject wiki!
 
 ## Team Members
-* Nick Cleintuar <Insert Image>
+* Nick Cleintuar [Insert Image]
   * _Lead Tester_
   * _Audio Engineer_
-* Martijn Gribnau <Insert Image>
+* Martijn Gribnau [Insert Image]
   * _Assistant Producer_
   * _Creative Director_
-* Jean de Leeuw <Insert Image>
+* Jean de Leeuw [Insert Image]
   * _**Scrum Master**_
   * _UI Editor_
   * _Lead Artist_
   * _Technical Artist_
-* Benjamin Los <Insert Image>
+* Benjamin Los [Insert Image]
   * _Game Designer_
   * _Lead Programmer_
   * _Project Manager/Producer_
-* Jurgen van Schagen <Insert Image>
+* Jurgen van Schagen [Insert Image]
   * _**Product Owner**_
   * _Animator_
   * _Product (Brand) Manager_
