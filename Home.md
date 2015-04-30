@@ -1,6 +1,7 @@
 Welcome to the ContextProject wiki!
 
 ## Team Members
+![](https://duckduckgo.com/assets/badges/logo_square.64.png)
 * Nick Cleintuar [Insert Image]
   * _Lead Tester_
   * _Audio Engineer_
