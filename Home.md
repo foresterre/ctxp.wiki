@@ -8,7 +8,7 @@ http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
   * _Audio Engineer_
 
 ![](https://duckduckgo.com/assets/badges/logo_square.64.png)
-* Martijn Gribnau [Upcoming this weekend]
+* Martijn Gribnau [Image upcoming this weekend]
   * _Assistant Producer_
   * _Creative Director_
 
