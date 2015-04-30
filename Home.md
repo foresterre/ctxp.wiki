@@ -8,13 +8,13 @@ http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
   * _Audio Engineer_
 
 ![](https://duckduckgo.com/assets/badges/logo_square.64.png)
-* Martijn Gribnau [Insert Image]
+* Martijn Gribnau [Upcoming this weekend]
   * _Assistant Producer_
   * _Creative Director_
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/2r.jpg)
-* Jean de Leeuw [Insert Image]
+* Jean de Leeuw 
   * _**Scrum Master**_
   * _UI Editor_
   * _Lead Artist_
@@ -22,13 +22,13 @@ http://ilumeo.com/~AIMinions/github/wiki/img/2r.jpg)
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/1r.jpg)
-* Benjamin Los [Insert Image]
+* Benjamin Los 
   * _Game Designer_
   * _Lead Programmer_
   * _Project Manager/Producer_
 
 ![](
-http://ilumeo.com/~AIMinions/github/wiki/img/Jurgenr.jpg)
+http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
 * Jurgen van Schagen
   * _**Product Owner**_
   * _Animator_
