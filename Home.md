@@ -2,8 +2,8 @@ Welcome to the ContextProject wiki!
 
 ## Team Members
 * Nick Cleintuar
-  * Lead Tester
-  * Audio Engineer
+  * _Lead Tester_
+  * _Audio Engineer_
 * Martijn Gribnau
   * Assistant Producer
   * Creative Director
