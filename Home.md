@@ -27,7 +27,7 @@ http://ilumeo.com/~AIMinions/github/wiki/img/1r.jpg)
   * _Project Manager/Producer_
 
 ![](
-http://ilumeo.com/~AIMinions/github/wiki/img/5r.jpg)
+http://ilumeo.com/~AIMinions/github/wiki/img/4r.jpg)
 * Jurgen van Schagen
   * _**Product Owner**_
   * _Animator_
