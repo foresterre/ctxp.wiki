@@ -2,18 +2,18 @@ Welcome to the ContextProject wiki!
 
 ## Team Members
 ![](http://ilumeo.com/~AIMinions/github/wiki/img/1i.jpg)
-* Nick Cleintuar
+* [Nick Cleintuar](https://github.com/nicktud)
   * _Lead Tester_
   * _Audio Engineer_
 
 ![](http://ilumeo.com/~AIMinions/github/wiki/img/2i.jpg)
-* Martijn Gribnau
+* [Martijn Gribnau](https://github.com/foresterre)
   * _Assistant Producer_
   * _Creative Director_
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/3i.jpg)
-* Jean de Leeuw 
+* [Jean de Leeuw](https://github.com/surskit) 
   * _**Scrum Master**_
   * _UI Editor_
   * _Lead Artist_
@@ -21,14 +21,14 @@ http://ilumeo.com/~AIMinions/github/wiki/img/3i.jpg)
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/4i.jpg)
-* Benjamin Los 
+* [Benjamin Los](https://github.com/sirpolomotro) 
   * _Game Designer_
   * _Lead Programmer_
   * _Project Manager/Producer_
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/5i.jpg)
-* Jurgen van Schagen
+* [Jurgen van Schagen](jurgenvs)
   * _**Product Owner**_
   * _Animator_
   * _Product (Brand) Manager_
