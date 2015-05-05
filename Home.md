@@ -28,7 +28,7 @@ http://ilumeo.com/~AIMinions/github/wiki/img/4i.jpg)
 
 ![](
 http://ilumeo.com/~AIMinions/github/wiki/img/5i.jpg)
-* [Jurgen van Schagen](jurgenvs)
+* [Jurgen van Schagen](https://github.com/jurgenvs)
   * _**Product Owner**_
   * _Animator_
   * _Product (Brand) Manager_
