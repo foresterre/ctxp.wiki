@@ -6,7 +6,7 @@ Welcome to the ContextProject wiki!
   * _Lead Tester_
   * _Audio Engineer_
 
-![](http://ilumeo.com/~AIMinions/github/wiki/img/2i.png)
+![](http://ilumeo.com/~AIMinions/github/wiki/img/2i.jpg)
 * Martijn Gribnau
   * _Assistant Producer_
   * _Creative Director_
