@@ -1,3 +1,6 @@
+#### Master
+Instructions for v7.0: You need to run the server module before starting the desktop/android launcher.
+
 #### [Design deliverables &amp; context deliverables](https://github.com/foresterre/ContextProject/tree/master/Design%20Documents%20%26%20Context%20Deliverables)
     
 contains:
@@ -16,5 +19,3 @@ contains (each week):
 * Sprint review & reptrospective
 
 
-#### Master
-Instructions: You need to run the server module before starting the desktop launcher.
