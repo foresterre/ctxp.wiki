@@ -14,3 +14,5 @@ contains (each week):
 * EAD
 * Sprint plan
 * Sprint review & reptrospective
+
+Oh en PS: Je moet eerst de server runnen voordat je de desktoplauncher start.
