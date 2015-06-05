@@ -1,3 +1,8 @@
+# [Notice on the current state of running the master branch v7.0](https://github.com/foresterre/ContextProject/wiki/Deliverables#master) 
+
+
+***
+
 Welcome to the ContextProject wiki!
 
 ## Team Members
