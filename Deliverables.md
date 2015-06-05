@@ -15,4 +15,6 @@ contains (each week):
 * Sprint plan
 * Sprint review & reptrospective
 
-Oh en PS: Je moet eerst de server runnen voordat je de desktoplauncher start.
+
+#### Master
+Instructions: You need to run the server module before starting the desktop launcher.
