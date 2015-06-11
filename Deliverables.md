@@ -14,7 +14,24 @@ contains:
 contains (for each week): 
 
 * EAD
+  * Week 3
+  * Week 4
+  * Week 5
+  * Week 6
+  * Week 7
 * Sprint plan
+  * [Week 2](https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%201/%5BGroup%204%5D%20Sprint%20Plan%20Week%202.pdf)
+  * [Week 3](https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%202/%5BGroup%204%5D%20Sprint%20Plan%20Week%203.pdf)
+  * Week 4
+  * Week 5
+  * Week 6
+  * Week 7
 * Sprint review & reptrospective
+  * [Week 2](https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%202/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%202.pdf)
+  * [Week 3] (https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%203/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%203.pdf)
+  * [Week 4] (https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%204/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%204.pdf)
+  * [Week 5] (https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%205/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%205.pdf)
+  * [Week 6] (https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%206/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%206.pdf)
+  * [Week 7] (https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%207/%5BGroup%204%5D%20Sprint%20Review%20%26%20Retrospective%20Week%207.pdf)
 
 
