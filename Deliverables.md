@@ -11,14 +11,10 @@ contains:
 
 #### [SE deliverables](https://github.com/foresterre/ContextProject/tree/master/SE%20deliverables)
 
-contains (for each week): 
+contains: 
 
 * EAD
-  * Week 3
-  * Week 4
-  * Week 5
-  * Week 6
-  * Week 7
+  * [Current version](https://www.sharelatex.com/project/554204f491a2e30531b5182b/output/output.pdf?cache_bust=1434014421375&compileGroup=standard&build=14de1ebab8f)
 * Sprint plan
   * [Week 2](https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%201/%5BGroup%204%5D%20Sprint%20Plan%20Week%202.pdf)
   * [Week 3](https://github.com/foresterre/ContextProject/blob/master/SE%20deliverables/Week%202/%5BGroup%204%5D%20Sprint%20Plan%20Week%203.pdf)
