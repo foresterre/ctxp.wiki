@@ -1,11 +1,11 @@
 #Executable distributions:
 
 ##Server (including dependencies):
-[http://1drv.ms/1N20v3k](Server Jar)
+[Server JAR](http://1drv.ms/1N20v3k)
 
 ## Android APK
-[http://1drv.ms/1N20v3k](Android 4+)
+[Android 4+](http://1drv.ms/1N20v3k)
 
 ## Aquarium
-[http://1drv.ms/1N20v3k](Aquarium Jar)
+[Aquarium JAR](http://1drv.ms/1N20v3k)
 
