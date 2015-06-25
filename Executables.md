@@ -4,8 +4,9 @@
 * [Server JAR](http://1drv.ms/1N20v3k)
 
 ## Android APK
-* [Android Loose APK](http://1drv.ms/1Cps7K6)
-* [Android Chi APK](http://1drv.ms/1IgfqHS)
+* [Android Loose APK (2015-06-22)](http://1drv.ms/1Cps7K6)
+* [Android Chi APK (2015-06-25) _Only changes a two images_](http://1drv.ms/1IgfqHS)
+
 
 
 ## Aquarium
