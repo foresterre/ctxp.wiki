@@ -5,7 +5,7 @@
 
 ## Android APK
 * [Android Loose APK (2015-06-22)](http://1drv.ms/1Cps7K6)
-* [Android Chi APK (2015-06-25) _Changes a two images_](http://1drv.ms/1IgfqHS)
+* [Android Chi APK (2015-06-25) _Changes two images_](http://1drv.ms/1IgfqHS)
 
 
 
